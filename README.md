@@ -1,16 +1,49 @@
-## Hi there 👋
+# Mikihiro Miura
 
-<!--
-**mikihiro-miura/mikihiro-miura** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello, I am Mikihiro Miura.
 
-Here are some ideas to get you started:
+I am interested in AI, robotics, 3D modeling, CAD, 3D printing, web development, and digital fabrication.
+I enjoy building small tools, experimenting with hardware and software, and turning ideas into working prototypes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Interests
+
+* AI applications
+* Robotics
+* 3D modeling
+* CAD / 3D printing
+* Digital fabrication
+* Automation tools
+
+## Skills / Tools
+
+### Programming Languages
+
+* Python
+* C
+* Arduino / C++
+* OpenSCAD
+* Markdown
+
+### Tools and Platforms
+
+* Git / GitHub
+* VS Code
+* Unity
+* FreeCAD
+* OpenSCAD
+* Fusion 360
+* Arduino
+* Raspberry Pi
+* 3D printers
+* Laser cutters
+
+## Currently Learning
+
+* AI application development
+* CAD automation
+* Robotics programming
+* Software development practices
+
+## Contact
+
+* GitHub: @mikihiro-miura
